@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "lib": ["DOM", "ESNext"],
+    "strict": true,
+    "moduleResolution": "node",
+    "types": ["chrome"],
+    "baseUrl": "."
+  },
+  "include": ["src/**/*"]
+}

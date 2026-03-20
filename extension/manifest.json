@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "WhatThouMean",
+  "version": "1.0",
+  "description": "Modernizes Victorian English in Netflix subtitles.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://localhost/*",
+    "https://www.netflix.com/*"
+  ],
+  "background": {
+    "service_worker": "dist/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.netflix.com/*"],
+      "js": ["dist/contentScript.js"]
+    }
+  ]
+}
